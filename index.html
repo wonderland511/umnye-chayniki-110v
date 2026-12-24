@@ -109,6 +109,16 @@ td.best,th.best{background:rgba(79,209,168,.08)}
 .yes{color:var(--good);font-weight:700}.warnc{color:var(--hot);font-weight:700}
 td small{color:var(--muted);font-size:12.5px}
 
+/* phone */
+.phone{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}
+@media (max-width:900px){ .phone{grid-template-columns:1fr;max-width:620px;margin:0 auto} }
+.phone-text{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.phone-text p{margin:0 0 14px;font-size:16px}
+.phone-text p.w{color:var(--hot);font-weight:600;margin:0}
+ol.ph{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:14px;counter-reset:ph}
+ol.ph li{position:relative;padding-left:46px;font-size:16px;min-height:32px}
+ol.ph li::before{counter-increment:ph;content:counter(ph);position:absolute;left:0;top:-3px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;display:flex;align-items:center;justify-content:center}
+
 .alert{border:1px solid rgba(255,181,71,.5);background:var(--hot-bg);border-radius:18px;padding:16px 18px;font-size:15.5px}
 .alert p{margin:0 0 6px}.alert p:last-child{margin:0}
 .alert b.h{color:var(--hot)}
@@ -132,7 +142,7 @@ footer a{color:var(--muted)}
 <header class="hero">
   <div class="eyebrow reveal">Термопот · 120 В · доставка в Рио-де-Жанейро</div>
   <h1 class="reveal d1">Горячая вода в&nbsp;6:00 каждый день — без приложения и&nbsp;таймера</h1>
-  <p class="lead reveal d2">Термопот держит воду горячей круглосуточно. Налили, выбрали 98&nbsp;°C — и&nbsp;утром просто нажимаете кнопку налива. Цены проверены 24.12.2026.</p>
+  <p class="lead reveal d2">Термопот держит воду горячей круглосуточно. Налили, выбрали 98&nbsp;°C — и&nbsp;утром просто нажимаете кнопку налива. Включать с&nbsp;телефона можно через умную розетку — <a href="#phone">ниже</a>. Цены проверены 24.12.2026.</p>
 </header>
 
 <section id="how">
@@ -141,7 +151,7 @@ footer a{color:var(--muted)}
     <img class="sticker" src="img/cat.jpg" alt="Смешной котик засунул голову в кружку" title="«My cat might have a drinking problem» — William J Sisti, Wikimedia Commons, CC BY-SA 2.0" width="116" height="116">
   </div>
   <div class="steps">
-    <div class="step reveal d1"><span class="n">1</span><p><b>Налить воду</b>До 3–4 л. Доливать лучше вечером: полный Zojirushi CD-WCC закипает за 31–39 минут.</p></div>
+    <div class="step reveal d1"><span class="n">1</span><p><b>Налить воду</b>2,2–4 л. Доливать лучше вечером: полный термопот закипает за 23–39 минут.</p></div>
     <div class="step reveal d2"><span class="n">2</span><p><b>Выбрать 98&nbsp;°C</b>Термопот сам кипятит воду и дальше держит температуру — днём и ночью.</p></div>
     <div class="step hot reveal d3"><span class="n">3</span><p><b>Утром — кнопка налива</b>Вода уже горячая. Ничего включать заранее не нужно.</p></div>
   </div>
@@ -170,7 +180,7 @@ footer a{color:var(--muted)}
         <ul class="f">
           <li class="y">Держит 98, 90, 80 или 70&nbsp;°C всё время</li>
           <li class="y">На поддержание 98&nbsp;°C — в среднем 48&nbsp;Вт</li>
-          <li class="y">Налив кнопкой, обычная розетка на 10&nbsp;А</li>
+          <li class="y">Налив кнопкой, полный закипает за 39 мин</li>
           <li class="y">4,6★ — 2&nbsp;481 оценка</li>
         </ul>
         <div class="price"><span class="usd num">$360,06</span><span class="brl num">(R$&nbsp;2&nbsp;044,40)</span></div>
@@ -200,7 +210,7 @@ footer a{color:var(--muted)}
         <ul class="f">
           <li class="y">Та же модель, на 1 л меньше</li>
           <li class="y">На поддержание 98&nbsp;°C — в среднем 41&nbsp;Вт</li>
-          <li class="y">Налив кнопкой, обычная розетка на 10&nbsp;А</li>
+          <li class="y">Налив кнопкой, полный закипает за 31 мин</li>
           <li class="y">4,6★ — 1&nbsp;260 оценок</li>
         </ul>
         <div class="price"><span class="usd num">$350,68</span><span class="brl num">(R$&nbsp;1&nbsp;991,11)</span></div>
@@ -228,9 +238,9 @@ footer a{color:var(--muted)}
         <h3>Zojirushi CV-JAC40XB</h3>
         <p class="spec">4 л · 120 В · 930 Вт</p>
         <ul class="f">
-          <li class="y">Держит 97, 90, 79 или 71&nbsp;°C всё время</li>
-          <li class="y">Вакуумный корпус часть тепла держит без электричества</li>
-          <li class="y">Налив кнопкой, обычная розетка на 10&nbsp;А</li>
+          <li class="y">Держит 98, 90, 80 или 70&nbsp;°C всё время</li>
+          <li class="y">Вакуумный корпус: на поддержание 98&nbsp;°C — в среднем 28&nbsp;Вт, меньше всех</li>
+          <li class="y">Налив кнопкой, полный закипает за 30 мин</li>
           <li class="y">4,5★ — 172 оценки</li>
         </ul>
         <div class="price"><span class="usd num">$444,32</span><span class="brl num">(R$&nbsp;2&nbsp;522,81)</span></div>
@@ -241,36 +251,84 @@ footer a{color:var(--muted)}
       </div>
     </article>
 
-    <!-- 4. Tiger PDU-A40U-K -->
+    <!-- 4. Zojirushi CW-PZC22 -->
     <article class="card reveal d4">
       <div class="gallery" data-gallery>
         <div class="slides">
-          <button type="button" aria-label="Увеличить фото 1"><img src="img/tiger-1.jpg" alt="Термопот Tiger PDU-A40U-K, 4 литра" width="614" height="1000"></button>
-          <button type="button" aria-label="Увеличить фото 2"><img src="img/tiger-2.jpg" alt="Tiger PDU-A40U-K: налив горячей воды" loading="lazy" width="1000" height="1000"></button>
-          <button type="button" aria-label="Увеличить фото 3"><img src="img/tiger-3.jpg" alt="Tiger PDU-A40U-K: дисплей и кнопки" loading="lazy" width="1000" height="1000"></button>
+          <button type="button" aria-label="Увеличить фото 1"><img src="img/pzc22-1.jpg" alt="Термопот Zojirushi CW-PZC22, 2,2 литра, белый с цветочным узором" width="556" height="1000"></button>
+          <button type="button" aria-label="Увеличить фото 2"><img src="img/pzc22-2.jpg" alt="Zojirushi CW-PZC22 на кухне рядом с чашкой" loading="lazy" width="1000" height="1000"></button>
+          <button type="button" aria-label="Увеличить фото 3"><img src="img/pzc22-3.jpg" alt="Zojirushi CW-PZC22 с открытой крышкой" loading="lazy" width="506" height="1000"></button>
         </div>
         <button class="gnav prev" type="button" aria-label="Предыдущее фото">‹</button>
         <button class="gnav next" type="button" aria-label="Следующее фото">›</button>
         <div class="dots"></div>
       </div>
       <div class="card-body">
-        <div class="tags"><span class="badge warn">Нужна розетка 20&nbsp;А</span></div>
-        <h3>Tiger PDU-A40U-K</h3>
-        <p class="spec">4 л · 120 В · 1500 Вт</p>
+        <div class="tags"><span class="badge">Самый маленький</span><span class="badge">Дешевле всех</span></div>
+        <h3>Zojirushi CW-PZC22</h3>
+        <p class="spec">2,2 л · 120 В · 840 Вт · белый с цветочным узором</p>
         <ul class="f">
-          <li class="y">Держит 98, 90, 80 или 70&nbsp;°C всё время</li>
-          <li class="y">Налив рычагом, автоблокировка через 10 с</li>
-          <li class="w">1500 Вт — переходник и розетка нужны на 20&nbsp;А</li>
-          <li class="w">Режим экономии снижает температуру — для утра его не включать</li>
+          <li class="y">Держит 98&nbsp;°C всё время (одна температура)</li>
+          <li class="y">На поддержание — в среднем 40&nbsp;Вт</li>
+          <li class="y">Полный закипает за 23–26 мин</li>
+          <li class="w">Налив ручной помпой: нажать кнопку на крышке</li>
+          <li class="w">Мало в наличии: 24.12 оставалось 2 шт.</li>
         </ul>
-        <div class="price"><span class="usd num">$350,76</span><span class="brl num">(R$&nbsp;1&nbsp;991,58)</span></div>
-        <p class="price-note">Пошлины уже в цене. Доставка R$&nbsp;8,90 ($1,57), около 5 января. 4,6★ — 621 оценка.</p>
+        <div class="price"><span class="usd num">$212,29</span><span class="brl num">(R$&nbsp;1&nbsp;205,35)</span></div>
+        <p class="price-note">Пошлины уже в цене. Доставка R$&nbsp;8,90 ($1,57), 5–13 января. Оценок на Amazon.com.br пока нет.</p>
         <div class="btns">
-          <a class="btn primary" href="https://www.amazon.com.br/dp/B00QKUJZIC" target="_blank" rel="noopener">Amazon <small>$350,76<br>(R$&nbsp;1&nbsp;991,58)</small></a>
+          <a class="btn primary" href="https://www.amazon.com.br/dp/B00009K3TJ" target="_blank" rel="noopener">Amazon <small>$212,29<br>(R$&nbsp;1&nbsp;205,35)</small></a>
         </div>
       </div>
     </article>
 
+  </div>
+</section>
+
+<section id="phone">
+  <h2 class="reveal">С телефона</h2>
+  <div class="phone">
+    <div class="phone-text reveal d1">
+      <p>Термопотов со своим приложением на 110–127&nbsp;В в&nbsp;продаже не нашлось: у&nbsp;Xiaomi с&nbsp;приложением только 220–240&nbsp;В. Рабочий способ — умная розетка: термопот включается и&nbsp;выключается из приложения, вручную или по расписанию.</p>
+      <ol class="ph">
+        <li>Термопот через переходник на 20&nbsp;А — в умную розетку, её — в стенную розетку на 20&nbsp;А.</li>
+        <li>В приложении EKAZA поставить включение на 5:15 каждый день. Полный CD-WCC40 закипает за 39 минут — к 6:00 вода готова.</li>
+        <li>Выключение — по желанию, например в 23:00, чтобы ночью не тратить электричество. Можно и не выключать: тогда розетка — просто кнопка в телефоне.</li>
+      </ol>
+      <p>При подаче питания Zojirushi сам кипятит воду и переходит на поддержание тепла — так написано в инструкциях CD-WCC, CV-JAC и CW-PZC. CD-WCC после такого включения держит 90&nbsp;°C, CW-PZC22 — 98&nbsp;°C.</p>
+      <p class="w">! Температуру из приложения не выбрать — только вкл/выкл.</p>
+    </div>
+
+    <!-- Умная розетка EKAZA T105 -->
+    <article class="card reveal d2">
+      <div class="gallery" data-gallery>
+        <div class="slides">
+          <button type="button" aria-label="Увеличить фото 1"><img src="img/ekaza-1.jpg" alt="Умная розетка EKAZA T105 на 20 А с коробкой" width="1000" height="1000"></button>
+          <button type="button" aria-label="Увеличить фото 2"><img src="img/ekaza-2.jpg" alt="EKAZA T105: бразильское гнездо и кнопка" loading="lazy" width="1000" height="1000"></button>
+          <button type="button" aria-label="Увеличить фото 3"><img src="img/ekaza-3.jpg" alt="EKAZA T105: вилка на 20 А" loading="lazy" width="999" height="1000"></button>
+        </div>
+        <button class="gnav prev" type="button" aria-label="Предыдущее фото">‹</button>
+        <button class="gnav next" type="button" aria-label="Следующее фото">›</button>
+        <div class="dots"></div>
+      </div>
+      <div class="card-body">
+        <div class="tags"><span class="badge green">Wi‑Fi · расписание</span></div>
+        <h3>Умная розетка EKAZA T105</h3>
+        <p class="spec">20 А · 127 В · Wi‑Fi 2,4 ГГц</p>
+        <ul class="f">
+          <li class="y">Вкл/выкл с телефона и по расписанию — приложение EKAZA</li>
+          <li class="y">Приложение есть в <a href="https://apps.apple.com/br/app/ekaza/id1468614367" target="_blank" rel="noopener">App Store</a> и <a href="https://play.google.com/store/apps/details?id=com.ekstech.ekaza&amp;gl=BR" target="_blank" rel="noopener">Google Play</a> Бразилии</li>
+          <li class="y">Alexa и Google Assistant, сертификат ANATEL</li>
+          <li class="y">4,7★ — 2&nbsp;866 оценок</li>
+          <li class="w">Вилка на 20&nbsp;А — нужна розетка на 20&nbsp;А</li>
+        </ul>
+        <div class="price"><span class="usd num">$9,18</span><span class="brl num">(R$&nbsp;52,15)</span></div>
+        <p class="price-note">Доставка бесплатная, около 4 января (показано для Сан-Паулу).</p>
+        <div class="btns">
+          <a class="btn primary" href="https://www.amazon.com.br/dp/B09M56VH6F" target="_blank" rel="noopener">Amazon <small>$9,18<br>(R$&nbsp;52,15)</small></a>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -279,16 +337,18 @@ footer a{color:var(--muted)}
   <p class="hint">Таблица листается вбок →</p>
   <div class="tbl-wrap reveal d1">
     <table>
-      <thead><tr><th></th><th class="best">★ Zojirushi CD-WCC40</th><th>Zojirushi CD-WCC30</th><th>Zojirushi CV-JAC40XB</th><th>Tiger PDU-A40U-K</th></tr></thead>
+      <thead><tr><th></th><th class="best">★ Zojirushi CD-WCC40</th><th>Zojirushi CD-WCC30</th><th>Zojirushi CV-JAC40XB</th><th>Zojirushi CW-PZC22</th></tr></thead>
       <tbody>
         <tr><th>Держит горячей всё время</th><td class="best yes">Да</td><td class="yes">Да</td><td class="yes">Да</td><td class="yes">Да</td></tr>
-        <tr><th>Температура</th><td class="best">98 / 90 / 80 / 70&nbsp;°C</td><td>98 / 90 / 80 / 70&nbsp;°C</td><td>97 / 90 / 79 / 71&nbsp;°C</td><td>98 / 90 / 80 / 70&nbsp;°C</td></tr>
-        <tr><th>Объём</th><td class="best">4 л</td><td>3 л</td><td>4 л</td><td>4 л</td></tr>
-        <tr><th>Мощность</th><td class="best num">700 Вт</td><td class="num">700 Вт</td><td class="num">930 Вт</td><td class="num warnc">1500 Вт</td></tr>
-        <tr><th>Розетка и переходник</th><td class="best">10&nbsp;А</td><td>10&nbsp;А</td><td>10&nbsp;А</td><td class="warnc">20&nbsp;А</td></tr>
-        <tr><th>Налив</th><td class="best">Кнопка</td><td>Кнопка</td><td>Кнопка</td><td>Рычаг</td></tr>
-        <tr><th>Оценка на Amazon</th><td class="best">4,6★ · 2&nbsp;481</td><td>4,6★ · 1&nbsp;260</td><td>4,5★ · 172</td><td>4,6★ · 621</td></tr>
-        <tr><th>Цена с пошлинами</th><td class="best num"><b>$360,06</b> <small>(R$&nbsp;2&nbsp;044,40)</small></td><td class="num"><b>$350,68</b> <small>(R$&nbsp;1&nbsp;991,11)</small></td><td class="num"><b>$444,32</b> <small>(R$&nbsp;2&nbsp;522,81)</small></td><td class="num"><b>$350,76</b> <small>(R$&nbsp;1&nbsp;991,58)</small></td></tr>
+        <tr><th>Температура</th><td class="best">98 / 90 / 80 / 70&nbsp;°C</td><td>98 / 90 / 80 / 70&nbsp;°C</td><td>98 / 90 / 80 / 70&nbsp;°C</td><td>98&nbsp;°C</td></tr>
+        <tr><th>Объём</th><td class="best">4 л</td><td>3 л</td><td>4 л</td><td>2,2 л</td></tr>
+        <tr><th>Закипает полный</th><td class="best">39 мин</td><td>31 мин</td><td>30 мин</td><td>23–26 мин</td></tr>
+        <tr><th>Поддержание 98&nbsp;°C</th><td class="best num">≈ 48 Вт</td><td class="num">≈ 41 Вт</td><td class="num">≈ 28 Вт</td><td class="num">≈ 40 Вт</td></tr>
+        <tr><th>Мощность</th><td class="best num">700 Вт</td><td class="num">700 Вт</td><td class="num">930 Вт</td><td class="num">840 Вт</td></tr>
+        <tr><th>Налив</th><td class="best">Кнопка</td><td>Кнопка</td><td>Кнопка</td><td>Ручная помпа</td></tr>
+        <tr><th>Сам закипает при включении в&nbsp;розетку</th><td class="best yes">Да</td><td class="yes">Да</td><td class="yes">Да</td><td class="yes">Да</td></tr>
+        <tr><th>Оценка на Amazon</th><td class="best">4,6★ · 2&nbsp;481</td><td>4,6★ · 1&nbsp;260</td><td>4,5★ · 172</td><td>Нет оценок</td></tr>
+        <tr><th>Цена с пошлинами</th><td class="best num"><b>$360,06</b> <small>(R$&nbsp;2&nbsp;044,40)</small></td><td class="num"><b>$350,68</b> <small>(R$&nbsp;1&nbsp;991,11)</small></td><td class="num"><b>$444,32</b> <small>(R$&nbsp;2&nbsp;522,81)</small></td><td class="num"><b>$212,29</b> <small>(R$&nbsp;1&nbsp;205,35)</small></td></tr>
       </tbody>
     </table>
   </div>
@@ -296,15 +356,15 @@ footer a{color:var(--muted)}
 
 <section id="power">
   <div class="alert reveal">
-    <p><b class="h">Розетка.</b> Все четыре — на 120&nbsp;В, для сети 110–127&nbsp;В. В розетку 220&nbsp;В не включать. Вилка американская — нужен переходник под бразильскую розетку.</p>
-    <p><b class="h">Доставка.</b> R$&nbsp;8,90 и 5 января Amazon показал для Сан-Паулу. Для Рио стоимость и срок пересчитаются при оформлении.</p>
-    <p><b class="h">Электричество.</b> По инструкции Zojirushi, поддержание 98&nbsp;°C — в среднем 41–48&nbsp;Вт, это около 1–1,2&nbsp;кВт·ч в сутки.</p>
+    <p><b class="h">Розетка.</b> Все четыре — на 120&nbsp;В, для сети 110–127&nbsp;В. В розетку 220&nbsp;В не включать. По инструкциям Zojirushi нужна отдельная розетка от 15&nbsp;А, без других приборов на ней — в бразильском стандарте это розетка на 20&nbsp;А. Вилка американская — нужен переходник на 20&nbsp;А.</p>
+    <p><b class="h">Доставка.</b> Стоимость и срок Amazon показал для Сан-Паулу. Для Рио они пересчитаются при оформлении.</p>
+    <p><b class="h">Электричество.</b> По инструкциям Zojirushi, поддержание 98&nbsp;°C — в среднем 28–48&nbsp;Вт, это около 0,7–1,2&nbsp;кВт·ч в сутки.</p>
   </div>
 </section>
 
 <footer>
   <p>Курс ЦБ Бразилии (PTAX, продажа) на 24.12.2026: 1&nbsp;$ = R$&nbsp;5,6779 (<a href="https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-24-2026'&amp;$format=json" target="_blank" rel="noopener">данные BCB</a>). Цены и наличие проверены 24.12.2026 и могут меняться.</p>
-  <p>Источники: <a href="https://store.zojirushi.com/cdn/shop/files/cdwcc_en.pdf" target="_blank" rel="noopener">инструкция Zojirushi CD-WCC (температуры, мощность, расход)</a> · <a href="https://www.amazon.com/dp/B09BP286Y3" target="_blank" rel="noopener">Zojirushi CV-JAC40XB на Amazon</a> · <a href="https://www.amazon.com/dp/B00QKUJZIC" target="_blank" rel="noopener">Tiger PDU-A40U-K на Amazon</a>.</p>
+  <p>Источники: инструкции Zojirushi — <a href="https://store.zojirushi.com/cdn/shop/files/cdwcc_en.pdf" target="_blank" rel="noopener">CD-WCC</a>, <a href="https://store.zojirushi.com/cdn/shop/files/cvjac_en.pdf" target="_blank" rel="noopener">CV-JAC</a>, <a href="https://store.zojirushi.com/cdn/shop/files/cwpzc_en.pdf" target="_blank" rel="noopener">CW-PZC</a> (температуры, мощность, расход, время закипания, розетка от 15&nbsp;А, закипание при включении) · <a href="https://www.mi.com/global/product/xiaomi-smart-electric-hot-water-dispenser-5l/specs/" target="_blank" rel="noopener">Xiaomi Smart Electric Hot Water Dispenser 5L — 220–240&nbsp;В</a> · цены, оценки и наличие — страницы товаров на Amazon.com.br.</p>
   <p>Фото: Amazon. Котик: William J Sisti, Wikimedia Commons, CC BY-SA 2.0.</p>
 </footer>
 
