@@ -65,7 +65,7 @@ ol.rank p.meta{margin:0;color:var(--muted);font-size:14.5px}
 .panel p.mini{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 ul.tl{list-style:none;margin:0 0 18px;padding:0 0 0 16px;border-left:2px solid var(--accent);display:grid;gap:10px}
 ul.tl:last-child{margin-bottom:0}
-ul.tl li{font-size:16px;display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:baseline}
+ul.tl li{font-size:16px;display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:baseline}
 ul.tl li b{color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
 ul.tl li.hot b{color:var(--hot)}
 ol.ph{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:12px;counter-reset:ph}
@@ -170,7 +170,7 @@ tr.total td,tr.total th{font-size:16px}
       <div>
         <h3>Fellow Stagg EKG Pro <span class="badge green">Беру</span></h3>
         <p>Расписание Daily встроено в сам чайник: вечером налить воду — в 6:00 вода 45&nbsp;°C. Работает без интернета и без приложения.</p>
-        <p>Минус: держит 45&nbsp;°C только час. Дольше — дополнительные расписания в приложении Fellow (7:00, 8:00…).</p>
+        <p>Минус: держит 45&nbsp;°C только час — примерно до 7:00. Нужна вода позже — один раз нажать на колёсико: снова нагреет до 45&nbsp;°C и продержит ещё час.</p>
         <p class="meta"><span class="num">$433,77</span> · в Рио доставка бесплатно, ≈&nbsp;20&nbsp;дней · <a href="#pots">карточка ↓</a></p>
       </div>
     </li>
@@ -211,15 +211,19 @@ tr.total td,tr.total th{font-size:16px}
       <h3>★ Fellow Stagg EKG Pro<span>сам греет по расписанию — без кнопок</span></h3>
       <p class="mini">Один раз — в меню чайника</p>
       <ol class="ph">
-        <li>Выставить часы.</li>
-        <li>Schedule → <b>Daily</b> → <b>6:00</b>, колёсиком — <b>45&nbsp;°C</b>. Hold — <b>60 мин</b>.</li>
-        <li>Нужно дольше часа — в приложении Fellow добавить расписания на <b>7:00, 8:00…</b> Каждое снова греет до 45&nbsp;°C и держит ещё час.</li>
+        <li>Меню → General → выставить <b>часы</b>. Без них расписание не работает.</li>
+        <li>Меню → Schedule → <b>Daily</b> → время <b>6:00</b>, температура <b>45&nbsp;°C</b>.</li>
+        <li>Меню → Hold → <b>60 мин</b> — это максимум.</li>
       </ol>
       <p class="mini">Каждый день</p>
       <ul class="tl">
         <li><b>Вечером</b>Налить воду — и всё.</li>
         <li class="hot"><b>6:00</b>Сам нагрел до 45&nbsp;°C. Кнопки не нужны.</li>
+        <li><b>До 7:00</b>Сам держит 45&nbsp;°C — час.</li>
+        <li><b>После 7:00</b>Чайник выключился. Нужна тёплая вода — один раз нажать на колёсико (на экране должно быть 45&nbsp;°C, если нет — повернуть до 45): снова нагреет и продержит ещё час. Так можно повторять.</li>
       </ul>
+      <p class="mini" style="margin-top:16px">Дольше часа без нажатия — нельзя</p>
+      <p class="txt">Приложение Fellow чайником не управляет — только обновляет прошивку. Добавить второе расписание или держать тепло больше 60 минут оно не может.</p>
     </div>
     <div class="panel reveal d2">
       <h3>Tuya Wi‑Fi 1,7&nbsp;л<span>если всё подтвердится</span></h3>
@@ -275,7 +279,7 @@ tr.total td,tr.total th{font-size:16px}
           <li class="y">40–100&nbsp;°C с точностью до градуса</li>
           <li class="y">Работает без интернета</li>
           <li class="y">4,3★ — 233 оценки на Amazon.com.br</li>
-          <li class="w">Держит температуру максимум 60 мин (Hold). Дольше — несколько расписаний в приложении Fellow (7:00, 8:00…); сколько их можно, Fellow не пишет</li>
+          <li class="w">Держит температуру максимум 60 мин (Hold). Дольше — только нажатием на колёсико: снова нагреет и продержит ещё час. Приложение Fellow чайником не управляет</li>
           <li class="w">Носик «гусиная шея» — наливать медленнее</li>
           <li class="w">На Amazon.com.br сейчас нет — продаёт импортёр Ecletiq, гарантия магазина 3 мес.</li>
         </ul>
@@ -397,7 +401,7 @@ tr.total td,tr.total th{font-size:16px}
         <tr><th>Как работает</th><td class="best">Сам греет в 6:00 каждый день</td><td>Расписание в приложении — если оно умеет 45&nbsp;°C</td><td>Держит 45&nbsp;°C после нажатия кнопки</td></tr>
         <tr><th>Каждый день руками</th><td class="best yes">Вечером: только вода</td><td class="warnc">Только вода — если подтвердится</td><td class="warnc">Вечером: вода + кнопка Keep Warm</td></tr>
         <tr><th>45&nbsp;°C</th><td class="best yes">Да <small>(40–100&nbsp;°C)</small></td><td class="warnc">Не подтверждено <small>(на панели 40, 60… и «−/+»)</small></td><td class="yes">Да</td></tr>
-        <tr><th>Держит температуру</th><td class="best">60 мин на одно расписание; дольше — несколько расписаний в приложении</td><td>По разбору — 12&nbsp;ч, не подтверждено</td><td class="yes">до 72&nbsp;ч</td></tr>
+        <tr><th>Держит температуру</th><td class="best">60 мин; дольше — нажать колёсико (ещё час)</td><td>По разбору — 12&nbsp;ч, не подтверждено</td><td class="yes">до 72&nbsp;ч</td></tr>
         <tr><th>Нужен интернет</th><td class="best yes">Нет</td><td class="warnc">Как правило, да — для расписания</td><td class="yes">Нет</td></tr>
         <tr><th>Объём</th><td class="best">0,9 л</td><td>1,7 л</td><td>1,3 л</td></tr>
         <tr><th>Мощность</th><td class="best num">1200 Вт</td><td>110&nbsp;В — неизвестно; у похожих 1400–1500&nbsp;Вт</td><td class="num">600 Вт</td></tr>
