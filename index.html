@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="color-scheme" content="dark light">
-<title>Вода 45 °C к 6:00 — сам, без умной розетки</title>
+<title>Вода 45 °C к 6:00 — что выбрать и доставка в Рио</title>
 <style>
 :root{
   --bg:#0b0f10; --bg2:#121819; --card:#141b1d; --line:#25302f; --text:#f1f5f4; --muted:#97a6a3;
@@ -18,11 +18,12 @@
     --accent:#0b7a5c; --accent-ink:#ffffff; --hot:#9a5800; --hot-bg:rgba(255,170,40,.16); --bad:#c62828; --good:#0b7a5c; --shadow:0 10px 30px rgba(17,32,28,.08); }
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
 b{font-weight:650}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .num{font-variant-numeric:tabular-nums;white-space:nowrap}
 
 @keyframes fadeInUp{ from{opacity:0;transform:translateY(16px);} to{opacity:1;transform:translateY(0);} }
@@ -34,17 +35,31 @@ header.hero{padding:60px 0 16px}
 .eyebrow{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
 h1{font-size:clamp(32px,5.2vw,54px);line-height:1.06;letter-spacing:-.025em;margin:10px 0 14px}
 h2{font-size:clamp(24px,3.3vw,32px);letter-spacing:-.02em;margin:0 0 18px;line-height:1.15}
-.lead{color:var(--muted);font-size:18.5px;max-width:820px;margin:0}
+.lead{color:var(--muted);font-size:18.5px;max-width:840px;margin:0}
+.sub{color:var(--muted);font-size:16px;margin:-8px 0 18px;max-width:820px}
 section{padding:30px 0}
+
+/* verdict */
+ol.rank{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+ol.rank > li{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+ol.rank > li.best{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),var(--shadow)}
+.rk{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;background:var(--line);color:var(--text)}
+li.best .rk{background:var(--accent);color:var(--accent-ink)}
+ol.rank h3{margin:2px 0 6px;font-size:21px;letter-spacing:-.015em;line-height:1.2;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ol.rank p{margin:0 0 8px;font-size:16px}
+ol.rank p.meta{margin:0;color:var(--muted);font-size:14.5px}
+.decide{margin-top:16px;border:1px solid rgba(255,181,71,.5);background:var(--hot-bg);border-radius:var(--radius);padding:20px}
+.decide h3{margin:0 0 12px;font-size:19px}
 
 /* how it works */
 .how-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px}
 .how-head h2{margin:0}
 .sticker{width:116px;height:116px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.3);transform:rotate(-7deg);flex:0 0 auto}
 @media (max-width:560px){ .sticker{width:86px;height:86px;border-width:4px} }
-.how2{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
-@media (max-width:820px){ .how2{grid-template-columns:1fr;max-width:620px;margin:0 auto} }
+.how3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+@media (max-width:980px){ .how3{grid-template-columns:1fr;max-width:620px;margin:0 auto} }
 .panel{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.panel.best{border-color:var(--accent)}
 .panel h3{font-size:20px;margin:0 0 14px;letter-spacing:-.015em;line-height:1.2}
 .panel h3 span{display:block;color:var(--muted);font-size:14.5px;font-weight:500;letter-spacing:0;margin-top:3px}
 .panel p.mini{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
@@ -54,12 +69,13 @@ ul.tl li{font-size:16px;display:grid;grid-template-columns:78px 1fr;gap:10px;ali
 ul.tl li b{color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
 ul.tl li.hot b{color:var(--hot)}
 ol.ph{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:12px;counter-reset:ph}
+ol.ph:last-child{margin-bottom:0}
 ol.ph li{position:relative;padding-left:46px;font-size:16px;min-height:32px}
 ol.ph li::before{counter-increment:ph;content:counter(ph);position:absolute;left:0;top:-3px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;display:flex;align-items:center;justify-content:center}
 
 /* products */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-items:stretch}
-@media (max-width:820px){ .grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+@media (max-width:980px){ .grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
 .card.best{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),var(--shadow)}
 .gallery{position:relative;background:#fff}
@@ -73,10 +89,12 @@ ol.ph li::before{counter-increment:ph;content:counter(ph);position:absolute;left
 .gnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(17,32,28,.55);color:#fff;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .gnav.prev{left:8px}.gnav.next{right:8px}
 .gnav:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.photo-note{position:absolute;left:10px;bottom:10px;font-size:11.5px;color:#3d4a46;background:rgba(255,255,255,.88);padding:3px 8px;border-radius:999px;pointer-events:none}
 .card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:11px;flex:1}
 .tags{display:flex;gap:7px;flex-wrap:wrap}
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--line);color:var(--text)}
 .badge.green{background:var(--accent);color:var(--accent-ink)}
+.badge.warn{background:var(--hot-bg);color:var(--hot);box-shadow:inset 0 0 0 1px rgba(255,181,71,.55)}
 .card h3{font-size:21px;margin:2px 0 0;line-height:1.15;letter-spacing:-.015em}
 .spec{color:var(--muted);font-size:14.5px;margin:-4px 0 0}
 ul.f{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:15px}
@@ -86,6 +104,7 @@ ul.f li.y::before{content:"✓";color:var(--good)}
 ul.f li.w::before{content:"!";color:var(--hot);left:4px}
 .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}
 .price .usd{font-size:31px;font-weight:750;letter-spacing:-.02em}
+.price .usd.soft{font-size:21px;font-weight:700}
 .price .brl{color:var(--muted);font-size:15.5px}
 .price-note{color:var(--muted);font-size:13.5px;margin:-6px 0 0}
 .btns{display:grid;gap:10px;margin-top:auto;padding-top:4px}
@@ -97,20 +116,31 @@ ul.f li.w::before{content:"!";color:var(--hot);left:4px}
 .card-body,.btns,.btn{min-width:0}
 .btn{flex-wrap:wrap}
 
+/* seller message */
+.two{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}
+@media (max-width:980px){ .two{grid-template-columns:1fr} }
+.msg{position:relative;margin:0;border:1px solid var(--line);background:var(--bg2);border-radius:16px;padding:16px 16px 70px;font:14.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;word-break:break-word;color:var(--text)}
+.copy{position:absolute;left:16px;right:16px;bottom:14px;min-height:46px;border-radius:12px;border:0;background:var(--accent);color:var(--accent-ink);font:600 16px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+.panel p.txt{margin:0 0 12px;font-size:15.5px}
+.panel p.txt:last-child{margin:0}
+
 /* table */
 .hint{display:none;color:var(--muted);font-size:14px;margin:-8px 0 12px}
-@media (max-width:600px){ .hint{display:block} }
+@media (max-width:760px){ .hint{display:block} }
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
-table{border-collapse:collapse;width:100%;min-width:540px;font-size:15px}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}
 th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td,tr:last-child th{border-bottom:0}
 thead th{font-size:14.5px;color:var(--text);font-weight:700;background:var(--bg2)}
-tbody th{font-weight:600;color:var(--muted);font-size:14px;width:24%}
+tbody th{font-weight:600;color:var(--muted);font-size:14px;width:19%}
 tbody th,thead th:first-child{position:sticky;left:0;z-index:1;background:var(--card)}
 thead th:first-child{background:var(--bg2)}
 td.best,th.best{background:rgba(79,209,168,.08)}
 .yes{color:var(--good);font-weight:700}.warnc{color:var(--hot);font-weight:700}
 td small{color:var(--muted);font-size:12.5px}
+tr.total td,tr.total th{font-size:16px}
+.tnote{color:var(--muted);font-size:14px;margin:12px 0 0}
 
 .alert{border:1px solid rgba(255,181,71,.5);background:var(--hot-bg);border-radius:18px;padding:16px 18px;font-size:15.5px}
 .alert p{margin:0 0 8px}.alert p:last-child{margin:0}
@@ -126,6 +156,7 @@ footer a{color:var(--muted)}
 .lb button{position:absolute;border:0;background:rgba(255,255,255,.16);color:#fff;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer}
 .lb button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .lb .x{top:18px;right:18px}.lb .l{left:16px;top:50%;transform:translateY(-50%)}.lb .r{right:16px;top:50%;transform:translateY(-50%)}
+.lb.single .l,.lb.single .r{display:none}
 .lb .cnt{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-size:15px}
 </style>
 </head>
@@ -134,17 +165,57 @@ footer a{color:var(--muted)}
 
 <header class="hero">
   <div class="eyebrow reveal">Вода 45&nbsp;°C · 120 В · доставка в Рио-де-Жанейро</div>
-  <h1 class="reveal d1">Тёплая вода 45&nbsp;°C в&nbsp;6:00 — без умной розетки</h1>
-  <p class="lead reveal d2">Fellow сам греет воду по расписанию каждый день — кнопки не нужны, только налить воду. GROWNSY держит 45&nbsp;°C до 72&nbsp;ч, но вечером нужно нажать одну кнопку. Термопоты Zojirushi убраны — ниже 70&nbsp;°C они не держат. Цены проверены 25.12.2026.</p>
+  <h1 class="reveal d1">Тёплая вода 45&nbsp;°C в&nbsp;6:00 — что выбрать</h1>
+  <p class="lead reveal d2">Мой выбор — <b>Fellow</b>: только у него подтверждено, что он сам греет воду до 45&nbsp;°C каждый день без кнопок. <b>Чайник Tuya</b> стоит рассмотреть, но покупать — только после ответа продавца. <b>GROWNSY</b> — в 3 раза дешевле Fellow, но вечером нужна одна кнопка. Цены и доставка в Рио проверены 25.12.2026.</p>
 </header>
+
+<section id="verdict">
+  <h2 class="reveal">Мой выбор в сухом остатке</h2>
+  <ol class="rank">
+    <li class="best reveal d1">
+      <div class="rk">1</div>
+      <div>
+        <h3>Fellow Stagg EKG Pro <span class="badge green">Беру</span></h3>
+        <p>Расписание Daily встроено в сам чайник: вечером налить воду — в 6:00 вода 45&nbsp;°C. Работает без интернета и без приложения.</p>
+        <p>Минус: держит 45&nbsp;°C только час. Дольше — дополнительные расписания в приложении Fellow (7:00, 8:00…).</p>
+        <p class="meta"><span class="num">$433,77</span> · в Рио доставка бесплатно, ≈&nbsp;20&nbsp;дней · <a href="#pots">карточка ↓</a></p>
+      </div>
+    </li>
+    <li class="reveal d2">
+      <div class="rk">2</div>
+      <div>
+        <h3>Чайник Tuya Wi‑Fi 1,7&nbsp;л <span class="badge warn">Только после проверки</span></h3>
+        <p>На бумаге он лучше Fellow: держал бы 45&nbsp;°C часами. Но главное не подтверждено: на панели нет отдельного режима 45&nbsp;°C, и неизвестно, можно ли выбрать 45&nbsp;°C и подогрев в расписании приложения.</p>
+        <p>Ещё расписание Tuya обычно работает через интернет, а версии на 110&nbsp;В, скорее всего, нужна розетка на 20&nbsp;А.</p>
+        <p class="meta">Цена и срок до Рио — в карточке AliExpress · <a href="#tuya-check">сначала письмо продавцу ↓</a></p>
+      </div>
+    </li>
+    <li class="reveal d3">
+      <div class="rk">3</div>
+      <div>
+        <h3>GROWNSY K113 <span class="badge">Если подходит одна кнопка</span></h3>
+        <p>Держит 45&nbsp;°C до 72&nbsp;ч, но каждый вечер нужно нажать Keep Warm.</p>
+        <p class="meta"><span class="num">$130,66</span> с доставкой · в Рио к пятнице, 15 января · <a href="#delivery">доставка ↓</a></p>
+      </div>
+    </li>
+  </ol>
+  <div class="decide reveal d4">
+    <h3>Как решить с Tuya</h3>
+    <ol class="ph">
+      <li>Отправить продавцу на AliExpress <a href="#tuya-check">готовое письмо</a> — 2 минуты.</li>
+      <li>Прислал скриншот: в автоматизации есть <b>температура 45&nbsp;°C</b> и <b>подогрев</b>, а нагрев стартует без кнопки → можно брать Tuya.</li>
+      <li>Не ответил или этого нет → берём <b>Fellow</b>.</li>
+    </ol>
+  </div>
+</section>
 
 <section id="how">
   <div class="how-head">
     <h2 class="reveal">Как это работает</h2>
     <img class="sticker" src="img/cat.jpg" alt="Смешной котик засунул голову в кружку" title="«My cat might have a drinking problem» — William J Sisti, Wikimedia Commons, CC BY-SA 2.0" width="116" height="116">
   </div>
-  <div class="how2">
-    <div class="panel reveal d1">
+  <div class="how3">
+    <div class="panel best reveal d1">
       <h3>★ Fellow Stagg EKG Pro<span>сам греет по расписанию — без кнопок</span></h3>
       <p class="mini">Один раз — в меню чайника</p>
       <ol class="ph">
@@ -159,6 +230,19 @@ footer a{color:var(--muted)}
       </ul>
     </div>
     <div class="panel reveal d2">
+      <h3>Tuya Wi‑Fi 1,7&nbsp;л<span>если всё подтвердится</span></h3>
+      <p class="mini">Один раз — в приложении Tuya</p>
+      <ol class="ph">
+        <li>Подключить к Wi‑Fi <b>2,4&nbsp;ГГц</b>.</li>
+        <li>«Сценарии» → «Автоматизация» → каждый день <b>6:00</b> → чайник: <b>45&nbsp;°C</b> + подогрев. Можно попросить Hey Tuya — потом открыть и проверить, что он создал.</li>
+      </ol>
+      <p class="mini">Каждый день</p>
+      <ul class="tl">
+        <li><b>Вечером</b>Налить воду — и всё.</li>
+        <li class="hot"><b>6:00</b>Сам греет до 45&nbsp;°C и держит. Нужен интернет.</li>
+      </ul>
+    </div>
+    <div class="panel reveal d3">
       <h3>GROWNSY K113<span>держит 45&nbsp;°C до 72&nbsp;ч, но с кнопкой</span></h3>
       <p class="mini">Один раз</p>
       <ol class="ph">
@@ -175,7 +259,7 @@ footer a{color:var(--muted)}
 </section>
 
 <section id="pots">
-  <h2 class="reveal">Два варианта</h2>
+  <h2 class="reveal">Три варианта</h2>
   <div class="grid">
 
     <!-- 1. Fellow Stagg EKG Pro -->
@@ -197,21 +281,52 @@ footer a{color:var(--muted)}
         <ul class="f">
           <li class="y">Расписание Daily встроено в сам чайник — каждый день только налить воду</li>
           <li class="y">40–100&nbsp;°C с точностью до градуса</li>
+          <li class="y">Работает без интернета</li>
           <li class="y">4,3★ — 233 оценки на Amazon.com.br</li>
           <li class="w">Держит температуру максимум 60 мин (Hold). Дольше — несколько расписаний в приложении Fellow (7:00, 8:00…); сколько их можно, Fellow не пишет</li>
           <li class="w">Носик «гусиная шея» — наливать медленнее</li>
           <li class="w">На Amazon.com.br сейчас нет — продаёт импортёр Ecletiq, гарантия магазина 3 мес.</li>
         </ul>
         <div class="price"><span class="usd num">$433,77</span><span class="brl num">(R$&nbsp;2&nbsp;462,90)</span></div>
-        <p class="price-note">Цена при оплате Pix; картой — $500,89 (R$&nbsp;2&nbsp;844). Пошлины и доставка в цене, около 20 дней.</p>
+        <p class="price-note">Цена при оплате Pix; картой — $500,89 (R$&nbsp;2&nbsp;844). Пошлины и доставка в Рио уже в цене, ≈&nbsp;20 дней.</p>
         <div class="btns">
           <a class="btn primary" href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq <small>$433,77<br>(R$&nbsp;2&nbsp;462,90)</small></a>
         </div>
       </div>
     </article>
 
-    <!-- 2. GROWNSY K113 -->
+    <!-- 2. Tuya Wi-Fi 1.7 L -->
     <article class="card reveal d2">
+      <div class="gallery" data-gallery>
+        <div class="slides">
+          <button type="button" aria-label="Увеличить фото"><img src="img/tuya-1.jpg" alt="Чайник Tuya Wi‑Fi 1,7 л: сенсорная панель с режимами 40, 60, 70, 80, 85 и 90 °C, кнопки WARM, плюс-минус и BOIL, значок Wi‑Fi" width="1000" height="1000"></button>
+        </div>
+        <span class="photo-note">Фото: фабричная карточка на Alibaba</span>
+      </div>
+      <div class="card-body">
+        <div class="tags"><span class="badge warn">Нужна проверка</span><span class="badge">Wi‑Fi · Tuya</span></div>
+        <h3>Чайник Tuya Wi‑Fi 1,7&nbsp;л</h3>
+        <p class="spec">1,7 л · сталь · Wi‑Fi 2,4 ГГц · приложение Tuya / Smart Life</p>
+        <ul class="f">
+          <li class="y">По описанию — 40–100&nbsp;°C и управление из приложения</li>
+          <li class="y">Если подтвердится — сам греет в 6:00 и держит тепло часами (в присланном разборе — 12&nbsp;ч)</li>
+          <li class="w">На панели режимы 40, 60, 70, 80, 85, 90&nbsp;°C и кнопки «−/+». Можно ли поставить ровно 45&nbsp;°C — не подтверждено</li>
+          <li class="w">Не подтверждено, что в автоматизации можно выбрать температуру и подогрев, а не только «включить»</li>
+          <li class="w">Расписание Tuya, как правило, идёт через облако: нет интернета в 6:00 — может не включиться</li>
+          <li class="w">Мощность версии 110&nbsp;В продавец не указал; у похожих — 1400–1500&nbsp;Вт, это розетка на 20&nbsp;А</li>
+          <li class="w">Бренда нет, независимых обзоров этой модели я не нашла; вернуть из Бразилии в Китай сложно</li>
+        </ul>
+        <div class="price"><span class="usd soft">Цена — в карточке AliExpress</span></div>
+        <p class="price-note">Мне AliExpress показывает проверку «я не робот», поэтому цену и срок до Рио я не вижу. Пошлины AliExpress считает при оформлении — <a href="#delivery">как именно ↓</a></p>
+        <div class="btns">
+          <a class="btn" href="https://www.aliexpress.us/item/3256810332887009.html" target="_blank" rel="noopener">AliExpress <small>похожая карточка<br>1,7 л, Tuya Wi‑Fi</small></a>
+          <a class="btn primary" href="#tuya-check">Письмо продавцу <small>текст готов ↓</small></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3. GROWNSY K113 -->
+    <article class="card reveal d3">
       <div class="gallery" data-gallery>
         <div class="slides">
           <button type="button" aria-label="Увеличить фото 1"><img src="img/grownsy-1.jpg" alt="Стеклянный чайник-подогреватель GROWNSY K113 с дисплеем и ручкой температуры" width="849" height="1000"></button>
@@ -223,26 +338,75 @@ footer a{color:var(--muted)}
         <div class="dots"></div>
       </div>
       <div class="card-body">
-        <div class="tags"><span class="badge green">Дешевле в 3 раза</span><span class="badge">45&nbsp;°C до 72&nbsp;ч</span></div>
+        <div class="tags"><span class="badge green">Дешевле Fellow в 3 раза</span><span class="badge">45&nbsp;°C до 72&nbsp;ч</span></div>
         <h3>GROWNSY K113</h3>
         <p class="spec">1,3 л · стекло · 120 В · 600 Вт</p>
         <ul class="f">
           <li class="y">45&nbsp;°C — ручкой, держит до 72&nbsp;ч</li>
           <li class="y">Есть кнопка Boil: вскипятит и сам перейдёт на 45&nbsp;°C</li>
-          <li class="y">Ни приложения, ни розетки с таймером</li>
+          <li class="y">Ни приложения, ни интернета, ни розетки с таймером</li>
           <li class="y">4,5★ — 1&nbsp;722 оценки</li>
           <li class="w">Без кнопки не обойтись: вечером нажать Keep Warm</li>
         </ul>
         <div class="price"><span class="usd num">$129,09</span><span class="brl num">(R$&nbsp;732,97)</span></div>
-        <p class="price-note">Пошлины уже в цене. Доставка R$&nbsp;8,90 ($1,57), около 12 января.</p>
+        <p class="price-note">Пошлины уже в цене. Доставка в Рио R$&nbsp;8,90 ($1,57), к пятнице, 15 января.</p>
         <div class="btns">
           <a class="btn primary" href="https://www.amazon.com.br/dp/B088D839T5" target="_blank" rel="noopener">Amazon <small>$129,09<br>(R$&nbsp;732,97)</small></a>
         </div>
       </div>
     </article>
 
-
   </div>
+</section>
+
+<section id="tuya-check">
+  <h2 class="reveal">Чайник Tuya: проверить до покупки</h2>
+  <p class="sub reveal d1">Продавец должен прислать скриншот экрана автоматизации. Если в нём есть температура 45&nbsp;°C и подогрев — чайник подходит.</p>
+  <div class="two">
+    <div class="panel reveal d1">
+      <p class="mini">Письмо продавцу — по-английски</p>
+      <pre class="msg" id="msg">Hello! Before I buy, please send screenshots from the Smart Life / Tuya app for this kettle (US 110–120 V version):
+
+1. Scene → Create → Automation → condition "Schedule" → Add action → this kettle: which functions are in the list? I need "set temperature" (45 °C) and "keep warm".
+2. Can a schedule start heating WITHOUT pressing any button on the kettle?
+3. What is the lowest temperature I can set, and the maximum keep-warm time?
+4. What is the power (W) of the 110–120 V version?
+
+Thank you!<button class="copy" type="button" id="copy">Скопировать письмо</button></pre>
+      <p class="txt" style="margin-top:12px">О чём письмо: 1)&nbsp;есть ли в расписании 45&nbsp;°C и подогрев; 2)&nbsp;стартует ли без кнопки; 3)&nbsp;минимум температуры и максимум подогрева; 4)&nbsp;мощность версии 110&nbsp;В.</p>
+    </div>
+    <div class="panel reveal d2">
+      <p class="mini">Когда придёт — 4 проверки</p>
+      <ol class="ph">
+        <li>Подключить к Wi‑Fi 2,4&nbsp;ГГц — на смешанной сети 2,4/5&nbsp;ГГц такие чайники часто не находятся.</li>
+        <li>На странице чайника: ставится ли <b>45&nbsp;°C</b> и сколько часов держит подогрев.</li>
+        <li>«Сценарии» → «+» → «Автоматизация» → «По расписанию» → 6:00, каждый день → «Действие» → чайник. Есть ли <b>температура</b> и <b>подогрев</b>.</li>
+        <li>Пробный запуск через 5 минут: налить воду, не трогать. Сам включился, нагрел до 45&nbsp;°C, держит? Потом — настоящий запуск в 6:00 и проверка воды в 7–8 утра.</li>
+      </ol>
+      <p class="txt" style="margin-top:14px">Hey Tuya можно попросить: «каждый день в 6:00 нагреть чайник до 45&nbsp;°C и держать тепло». Но ИИ использует только функции самого чайника: если выбора температуры нет, он просто поставит «включить».</p>
+      <p class="txt">Не подошло — открыть спор на AliExpress, пока действует защита покупателя.</p>
+    </div>
+  </div>
+</section>
+
+<section id="delivery">
+  <h2 class="reveal">Доставка в Рио</h2>
+  <p class="hint">Таблица листается вбок →</p>
+  <div class="tbl-wrap reveal d1">
+    <table>
+      <thead><tr><th></th><th class="best">★ Fellow Stagg EKG Pro</th><th>Tuya Wi‑Fi 1,7&nbsp;л</th><th>GROWNSY K113</th></tr></thead>
+      <tbody>
+        <tr><th>Магазин</th><td class="best"><a href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq</a> <small>импортёр из США</small></td><td><a href="https://www.aliexpress.us/item/3256810332887009.html" target="_blank" rel="noopener">AliExpress</a> <small>из Китая</small></td><td><a href="https://www.amazon.com.br/dp/B088D839T5" target="_blank" rel="noopener">Amazon.com.br</a> <small>продавец grownsyofficial</small></td></tr>
+        <tr><th>Цена</th><td class="best num">$433,77 <small>(R$&nbsp;2&nbsp;462,90, Pix)</small><br><small>картой $500,89 (R$&nbsp;2&nbsp;844)</small></td><td class="warnc">Видно в карточке</td><td class="num">$129,09 <small>(R$&nbsp;732,97)</small></td></tr>
+        <tr><th>Доставка</th><td class="best yes">Бесплатно</td><td>Видно в карточке</td><td class="num">$1,57 <small>(R$&nbsp;8,90)</small></td></tr>
+        <tr><th>Срок до Рио</th><td class="best">≈&nbsp;20 дней <small>(1 день сборка + 8–19 в пути)</small></td><td>Видно в карточке</td><td class="yes">К пятнице, 15 января</td></tr>
+        <tr><th>Пошлины</th><td class="best yes">Уже в цене — при получении ничего не платить</td><td>Считаются при оформлении. До $50 — только ICMS (в Рио 20&nbsp;%). Дороже $50 — ещё 60&nbsp;% минус $30</td><td class="yes">Уже в цене</td></tr>
+        <tr><th>Гарантия, возврат</th><td class="best">Гарантия Ecletiq 3 мес.</td><td>Защита покупателя AliExpress; возврат в Китай сложный</td><td>Через Amazon</td></tr>
+        <tr class="total"><th>Итого в Рио</th><td class="best num"><b>$433,77</b></td><td class="warnc">Цена + доставка + налоги — при оформлении</td><td class="num"><b>$130,66</b> <small>(R$&nbsp;741,87)</small></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tnote">Amazon посчитал доставку для центра Рио — для вашего адреса срок покажет при оформлении. Если на AliExpress при оформлении налоги не показаны — их возьмут при получении, и выйдет дороже.</p>
 </section>
 
 <section id="compare">
@@ -250,18 +414,17 @@ footer a{color:var(--muted)}
   <p class="hint">Таблица листается вбок →</p>
   <div class="tbl-wrap reveal d1">
     <table>
-      <thead><tr><th></th><th class="best">★ Fellow Stagg EKG Pro</th><th>GROWNSY K113</th></tr></thead>
+      <thead><tr><th></th><th class="best">★ Fellow Stagg EKG Pro</th><th>Tuya Wi‑Fi 1,7&nbsp;л</th><th>GROWNSY K113</th></tr></thead>
       <tbody>
-        <tr><th>Как работает</th><td class="best">Сам греет в 6:00 каждый день</td><td>Держит 45&nbsp;°C после нажатия кнопки</td></tr>
-        <tr><th>Каждый день руками</th><td class="best yes">Вечером: только вода</td><td class="warnc">Вечером: вода + кнопка Keep Warm</td></tr>
-        <tr><th>45&nbsp;°C</th><td class="best yes">Да <small>(40–100&nbsp;°C)</small></td><td class="yes">Да</td></tr>
-        <tr><th>Держит температуру</th><td class="best">60 мин на одно расписание; дольше — несколько расписаний в приложении</td><td class="yes">до 72&nbsp;ч</td></tr>
-        <tr><th>Объём</th><td class="best">0,9 л</td><td>1,3 л</td></tr>
-        <tr><th>Мощность</th><td class="best num">1200 Вт</td><td class="num">600 Вт</td></tr>
-        <tr><th>Вилка</th><td class="best warnc">Американская с&nbsp;заземлением, переходник запрещён</td><td>Американская → переходник</td></tr>
-        <tr><th>Оценка</th><td class="best">4,3★ · 233</td><td>4,5★ · 1&nbsp;722</td></tr>
-        <tr><th>Где купить</th><td class="best">Ecletiq, ≈ 20 дней</td><td>Amazon.com.br, ≈ 12 января</td></tr>
-        <tr><th>Цена с пошлинами</th><td class="best num"><b>$433,77</b> <small>(R$&nbsp;2&nbsp;462,90, Pix)</small></td><td class="num"><b>$129,09</b> <small>(R$&nbsp;732,97)</small></td></tr>
+        <tr><th>Как работает</th><td class="best">Сам греет в 6:00 каждый день</td><td>Расписание в приложении — если оно умеет 45&nbsp;°C</td><td>Держит 45&nbsp;°C после нажатия кнопки</td></tr>
+        <tr><th>Каждый день руками</th><td class="best yes">Вечером: только вода</td><td class="warnc">Только вода — если подтвердится</td><td class="warnc">Вечером: вода + кнопка Keep Warm</td></tr>
+        <tr><th>45&nbsp;°C</th><td class="best yes">Да <small>(40–100&nbsp;°C)</small></td><td class="warnc">Не подтверждено <small>(на панели 40, 60… и «−/+»)</small></td><td class="yes">Да</td></tr>
+        <tr><th>Держит температуру</th><td class="best">60 мин на одно расписание; дольше — несколько расписаний в приложении</td><td>По разбору — 12&nbsp;ч, не подтверждено</td><td class="yes">до 72&nbsp;ч</td></tr>
+        <tr><th>Нужен интернет</th><td class="best yes">Нет</td><td class="warnc">Как правило, да — для расписания</td><td class="yes">Нет</td></tr>
+        <tr><th>Объём</th><td class="best">0,9 л</td><td>1,7 л</td><td>1,3 л</td></tr>
+        <tr><th>Мощность</th><td class="best num">1200 Вт</td><td>110&nbsp;В — неизвестно; у похожих 1400–1500&nbsp;Вт</td><td class="num">600 Вт</td></tr>
+        <tr><th>Розетка</th><td class="best warnc">10&nbsp;А с заземлением, переходник запрещён</td><td class="warnc">Скорее всего 20&nbsp;А — уточнить</td><td>10&nbsp;А, вилка через переходник</td></tr>
+        <tr><th>Оценка</th><td class="best">4,3★ · 233</td><td>Не удалось проверить</td><td>4,5★ · 1&nbsp;722</td></tr>
       </tbody>
     </table>
   </div>
@@ -269,17 +432,19 @@ footer a{color:var(--muted)}
 
 <section id="power">
   <div class="alert reveal">
-    <p><b class="h">Розетка.</b> Оба на 120&nbsp;В — для сети 127&nbsp;В, в 220&nbsp;В не включать. Хватит обычной розетки на 10&nbsp;А: даже Fellow берёт 9,4&nbsp;А (1200&nbsp;Вт ÷ 127&nbsp;В).</p>
+    <p><b class="h">Розетка.</b> Fellow и GROWNSY — на 120&nbsp;В, для сети 127&nbsp;В; в 220&nbsp;В не включать. Им хватит обычной розетки на 10&nbsp;А: даже Fellow берёт 9,4&nbsp;А (1200&nbsp;Вт ÷ 127&nbsp;В).</p>
+    <p><b class="h">Tuya.</b> Розетка на 10&nbsp;А выдерживает до 1270&nbsp;Вт (10&nbsp;А × 127&nbsp;В). Если версия 110&nbsp;В на 1400–1500&nbsp;Вт, как у похожих, в сети 127&nbsp;В она возьмёт больше 12&nbsp;А — нужна розетка на 20&nbsp;А. Поэтому мощность — в письме продавцу.</p>
     <p><b class="h">Вилка Fellow.</b> Инструкция запрещает переходник и требует розетку с заземлением. Электрик поставит розетку под американскую вилку с тремя контактами — лучше на линии без других мощных приборов, так тоже просит инструкция.</p>
     <p><b class="h">Fellow ночью.</b> Инструкция просит не оставлять чайник без присмотра во время нагрева. Если вечером забыть налить воду, по расписанию он просто сам выключится.</p>
-    <p><b class="h">Доставка.</b> Срок и стоимость Amazon показал для Сан-Паулу. Для Рио они пересчитаются при оформлении.</p>
   </div>
 </section>
 
 <footer>
-  <p>Курс ЦБ Бразилии (PTAX, продажа) на 24.12.2026 — последний, 25.12 курс не публикуется: 1&nbsp;$ = R$&nbsp;5,6779 (<a href="https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-24-2026'&amp;$format=json" target="_blank" rel="noopener">данные BCB</a>). Цены и наличие проверены 25.12.2026 и могут меняться.</p>
-  <p>Источники: GROWNSY — <a href="https://www.amazon.com.br/dp/B088D839T5" target="_blank" rel="noopener">страница на Amazon.com.br</a> (температура, 120&nbsp;В, 600&nbsp;Вт, 72&nbsp;ч на фото продавца), <a href="https://manuals.plus/asin/B088D839T5" target="_blank" rel="noopener">инструкция</a> (кнопки Keep Warm и Boil) · Fellow — <a href="https://fellowproducts.com/blogs/product-tutorials/ekg-pro-menu-walkthrough" target="_blank" rel="noopener">меню: Schedule → Daily</a>, <a href="https://cdn.shopify.com/s/files/1/0057/6235/1219/files/StaggEKG_Pro_GTKYG_Mech_R4_Use.pdf" target="_blank" rel="noopener">гид Fellow</a> (расписание на нужную температуру, несколько расписаний — через приложение Fellow, Hold 15–60 мин), <a href="https://www.maxicoffee.com/images/pdf/FELLOW-Stagg-EKG-Pro-User-Manual.pdf" target="_blank" rel="noopener">инструкция по безопасности</a> (без переходника, заземление, не оставлять без присмотра), <a href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq</a> (цена, 40–100&nbsp;°C, срок, гарантия), <a href="https://www.amazon.com.br/dp/B0BF7HJ8MX" target="_blank" rel="noopener">Amazon.com.br</a> (оценка) · Zojirushi — <a href="https://store.zojirushi.com/cdn/shop/files/cdwcc_en.pdf" target="_blank" rel="noopener">инструкция CD-WCC</a> (98/90/80/70&nbsp;°C).</p>
-  <p>Фото: Amazon, Ecletiq. Котик: William J Sisti, Wikimedia Commons, CC BY-SA 2.0.</p>
+  <p>Курс ЦБ Бразилии (PTAX, продажа) на 24.12.2026 — последний, 25.12 курс не публикуется: 1&nbsp;$ = R$&nbsp;5,6779 (<a href="https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-24-2026'&amp;$format=json" target="_blank" rel="noopener">данные BCB</a>). Цены, наличие и доставка проверены 25.12.2026 и могут меняться.</p>
+  <p>Источники: GROWNSY — <a href="https://www.amazon.com.br/dp/B088D839T5" target="_blank" rel="noopener">страница на Amazon.com.br</a> (цена и доставка для адреса в Рио, пошлины в цене, 120&nbsp;В, 600&nbsp;Вт, 72&nbsp;ч на фото продавца), <a href="https://manuals.plus/asin/B088D839T5" target="_blank" rel="noopener">инструкция</a> (кнопки Keep Warm и Boil) · Fellow — <a href="https://fellowproducts.com/blogs/product-tutorials/ekg-pro-menu-walkthrough" target="_blank" rel="noopener">меню: Schedule → Daily</a>, <a href="https://cdn.shopify.com/s/files/1/0057/6235/1219/files/StaggEKG_Pro_GTKYG_Mech_R4_Use.pdf" target="_blank" rel="noopener">гид Fellow</a> (расписание на нужную температуру, несколько расписаний — через приложение Fellow, Hold 15–60 мин), <a href="https://www.maxicoffee.com/images/pdf/FELLOW-Stagg-EKG-Pro-User-Manual.pdf" target="_blank" rel="noopener">инструкция по безопасности</a> (без переходника, заземление, не оставлять без присмотра), <a href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq</a> (цена, 40–100&nbsp;°C, бесплатная доставка по Бразилии, 1 + 8–19 дней, гарантия), <a href="https://www.amazon.com.br/dp/B0BF7HJ8MX" target="_blank" rel="noopener">Amazon.com.br</a> (оценка).</p>
+  <p>Tuya — <a href="https://www.aliexpress.us/item/3256810332887009.html" target="_blank" rel="noopener">карточка AliExpress</a> (1,7&nbsp;л, Tuya Wi‑Fi, 40–100&nbsp;°C — по выдаче поиска; сама карточка для меня закрыта проверкой), <a href="https://www.alibaba.com/product-detail/Mutil-1-7L-Digital-Stainless-Steel_1601428259139.html" target="_blank" rel="noopener">фабричная карточка на Alibaba</a> (фото, режимы на панели), <a href="https://developer.tuya.com/en/demo/smart-kettle" target="_blank" rel="noopener">Tuya для разработчиков</a> (чайники Tuya в принципе умеют подогрев и расписание), <a href="https://community.home-assistant.io/t/kogan-smart-kettle/165466?page=5" target="_blank" rel="noopener">Home Assistant, чайник Kogan</a> (у реальной модели подогрев максимум 6&nbsp;ч — функции зависят от модели) · Пошлины — <a href="https://mistrelloassessoria.com.br/insights/compra-internacional-ate-50-dolares-imposto-zero/" target="_blank" rel="noopener">Mistrello, обновлено 14.12.2026</a> (до $50 пошлина 0 с 12.05.2026, дороже — 60&nbsp;% минус $30, налоги при оформлении), <a href="https://adoroimportar.com.br/blog/icms-importacao-por-estado/" target="_blank" rel="noopener">ICMS по штатам</a> (Рио — 20&nbsp;%).</p>
+  <p>Термопоты Zojirushi убраны: ниже 70&nbsp;°C они не держат (<a href="https://store.zojirushi.com/cdn/shop/files/cdwcc_en.pdf" target="_blank" rel="noopener">инструкция CD-WCC</a>: 98/90/80/70&nbsp;°C).</p>
+  <p>Фото: Amazon, Ecletiq, Alibaba. Котик: William J Sisti, Wikimedia Commons, CC BY-SA 2.0.</p>
 </footer>
 
 </div>
@@ -295,8 +460,8 @@ footer a{color:var(--muted)}
 <script>
 (function(){
   var lb=document.getElementById('lb'), lbImg=lb.querySelector('img'), cnt=lb.querySelector('.cnt'), list=[], idx=0, last=null;
-  function show(i){ idx=(i+list.length)%list.length; lbImg.src=list[idx].src; lbImg.alt=list[idx].alt; cnt.textContent=(idx+1)+' / '+list.length; }
-  function open(imgs,i){ last=document.activeElement; list=imgs; show(i); lb.classList.add('open'); document.body.style.overflow='hidden'; lb.querySelector('.x').focus(); }
+  function show(i){ idx=(i+list.length)%list.length; lbImg.src=list[idx].src; lbImg.alt=list[idx].alt; cnt.textContent=list.length>1?(idx+1)+' / '+list.length:''; }
+  function open(imgs,i){ last=document.activeElement; list=imgs; lb.classList.toggle('single',imgs.length<2); show(i); lb.classList.add('open'); document.body.style.overflow='hidden'; lb.querySelector('.x').focus(); }
   function close(){ lb.classList.remove('open'); document.body.style.overflow=''; if(last) last.focus(); }
   lb.querySelector('.x').onclick=close;
   lb.querySelector('.l').onclick=function(e){e.stopPropagation();show(idx-1)};
@@ -307,13 +472,24 @@ footer a{color:var(--muted)}
 
   document.querySelectorAll('[data-gallery]').forEach(function(g){
     var slides=g.querySelector('.slides'), btns=[].slice.call(slides.children), imgs=btns.map(function(b){return b.querySelector('img')}), dots=g.querySelector('.dots');
-    btns.forEach(function(b,i){ var d=document.createElement('span'); if(!i) d.className='on'; dots.appendChild(d); b.onclick=function(){ open(imgs,i); }; });
+    btns.forEach(function(b,i){ if(dots){ var d=document.createElement('span'); if(!i) d.className='on'; dots.appendChild(d); } b.onclick=function(){ open(imgs,i); }; });
     function cur(){ return Math.round(slides.scrollLeft/slides.clientWidth); }
     function go(i){ i=(i+btns.length)%btns.length; slides.scrollTo({left:i*slides.clientWidth,behavior:'smooth'}); }
-    g.querySelector('.prev').onclick=function(){ go(cur()-1); };
-    g.querySelector('.next').onclick=function(){ go(cur()+1); };
-    slides.addEventListener('scroll',function(){ var c=cur(); [].forEach.call(dots.children,function(d,i){ d.className=i===c?'on':''; }); },{passive:true});
+    var p=g.querySelector('.prev'), n=g.querySelector('.next');
+    if(p) p.onclick=function(){ go(cur()-1); };
+    if(n) n.onclick=function(){ go(cur()+1); };
+    if(dots) slides.addEventListener('scroll',function(){ var c=cur(); [].forEach.call(dots.children,function(d,i){ d.className=i===c?'on':''; }); },{passive:true});
   });
+
+  var cb=document.getElementById('copy');
+  if(cb){
+    cb.addEventListener('click',function(){
+      var pre=document.getElementById('msg'), text=pre.firstChild.nodeValue.replace(/\s+$/,'');
+      function done(){ cb.textContent='Скопировано ✓'; setTimeout(function(){ cb.textContent='Скопировать письмо'; },2200); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done,fallback); } else { fallback(); }
+      function fallback(){ var t=document.createElement('textarea'); t.value=text; t.setAttribute('readonly',''); t.style.position='fixed'; t.style.opacity='0'; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); done(); }catch(e){} document.body.removeChild(t); }
+    });
+  }
 })();
 </script>
 <script type="module">
@@ -321,7 +497,7 @@ footer a{color:var(--muted)}
   try {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const { animate, press, hover } = await import("https://cdn.jsdelivr.net/npm/motion@11/+esm");
-    document.querySelectorAll('.btn, .gnav').forEach(el => {
+    document.querySelectorAll('.btn, .gnav, .copy').forEach(el => {
       hover(el, () => { animate(el, { scale: 1.02 }, { duration: .2 }); return () => animate(el, { scale: 1 }, { duration: .2 }); });
       press(el, () => { animate(el, { scale: .97 }, { duration: .12 }); return () => animate(el, { scale: 1 }, { type: "spring", stiffness: 400, damping: 18 }); });
     });
