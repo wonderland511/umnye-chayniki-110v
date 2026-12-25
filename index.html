@@ -56,8 +56,8 @@ ol.rank p.meta{margin:0;color:var(--muted);font-size:14.5px}
 .how-head h2{margin:0}
 .sticker{width:116px;height:116px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.3);transform:rotate(-7deg);flex:0 0 auto}
 @media (max-width:560px){ .sticker{width:86px;height:86px;border-width:4px} }
-.how3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-@media (max-width:980px){ .how3{grid-template-columns:1fr;max-width:620px;margin:0 auto} }
+.how3{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-items:stretch}
+@media (max-width:820px){ .how3{grid-template-columns:1fr;max-width:620px;margin:0 auto} }
 .panel{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
 .panel.best{border-color:var(--accent)}
 .panel h3{font-size:20px;margin:0 0 14px;letter-spacing:-.015em;line-height:1.2}
@@ -74,8 +74,8 @@ ol.ph li{position:relative;padding-left:46px;font-size:16px;min-height:32px}
 ol.ph li::before{counter-increment:ph;content:counter(ph);position:absolute;left:0;top:-3px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;display:flex;align-items:center;justify-content:center}
 
 /* products */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-@media (max-width:980px){ .grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-items:stretch}
+@media (max-width:820px){ .grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
 .card.best{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),var(--shadow)}
 .gallery{position:relative;background:#fff}
@@ -127,13 +127,13 @@ ul.f li.w::before{content:"!";color:var(--hot);left:4px}
 
 /* table */
 .hint{display:none;color:var(--muted);font-size:14px;margin:-8px 0 12px}
-@media (max-width:760px){ .hint{display:block} }
+@media (max-width:600px){ .hint{display:block} }
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
-table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
 th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td,tr:last-child th{border-bottom:0}
 thead th{font-size:14.5px;color:var(--text);font-weight:700;background:var(--bg2)}
-tbody th{font-weight:600;color:var(--muted);font-size:14px;width:19%}
+tbody th{font-weight:600;color:var(--muted);font-size:14px;width:24%}
 tbody th,thead th:first-child{position:sticky;left:0;z-index:1;background:var(--card)}
 thead th:first-child{background:var(--bg2)}
 td.best,th.best{background:rgba(79,209,168,.08)}
@@ -166,7 +166,7 @@ footer a{color:var(--muted)}
 <header class="hero">
   <div class="eyebrow reveal">Вода 45&nbsp;°C · 120 В · доставка в Рио-де-Жанейро</div>
   <h1 class="reveal d1">Тёплая вода 45&nbsp;°C в&nbsp;6:00 — что выбрать</h1>
-  <p class="lead reveal d2">Мой выбор — <b>Fellow</b>: только у него подтверждено, что он сам греет воду до 45&nbsp;°C каждый день без кнопок. <b>Чайник Tuya</b> стоит рассмотреть, но покупать — только после ответа продавца. <b>GROWNSY</b> — в 3 раза дешевле Fellow, но вечером нужна одна кнопка. Цены и доставка в Рио проверены 25.12.2026.</p>
+  <p class="lead reveal d2">Мой выбор — <b>Fellow</b>: только у него подтверждено, что он сам греет воду до 45&nbsp;°C каждый день без кнопок. <b>Чайник Tuya</b> стоит рассмотреть, но покупать — только после ответа продавца. Цены и доставка в Рио проверены 25.12.2026.</p>
 </header>
 
 <section id="verdict">
@@ -188,14 +188,6 @@ footer a{color:var(--muted)}
         <p>На бумаге он лучше Fellow: держал бы 45&nbsp;°C часами. Но главное не подтверждено: на панели нет отдельного режима 45&nbsp;°C, и неизвестно, можно ли выбрать 45&nbsp;°C и подогрев в расписании приложения.</p>
         <p>Ещё расписание Tuya обычно работает через интернет, а версии на 110&nbsp;В, скорее всего, нужна розетка на 20&nbsp;А.</p>
         <p class="meta">Цена и срок до Рио — в карточке AliExpress · <a href="#tuya-check">сначала письмо продавцу ↓</a></p>
-      </div>
-    </li>
-    <li class="reveal d3">
-      <div class="rk">3</div>
-      <div>
-        <h3>GROWNSY K113 <span class="badge">Если подходит одна кнопка</span></h3>
-        <p>Держит 45&nbsp;°C до 72&nbsp;ч, но каждый вечер нужно нажать Keep Warm.</p>
-        <p class="meta"><span class="num">$130,66</span> с доставкой · в Рио к пятнице, 15 января · <a href="#delivery">доставка ↓</a></p>
       </div>
     </li>
   </ol>
@@ -242,24 +234,11 @@ footer a{color:var(--muted)}
         <li class="hot"><b>6:00</b>Сам греет до 45&nbsp;°C и держит. Нужен интернет.</li>
       </ul>
     </div>
-    <div class="panel reveal d3">
-      <h3>GROWNSY K113<span>держит 45&nbsp;°C до 72&nbsp;ч, но с кнопкой</span></h3>
-      <p class="mini">Один раз</p>
-      <ol class="ph">
-        <li>Ручкой выставить <b>45&nbsp;°C</b>.</li>
-      </ol>
-      <p class="mini">Каждый день</p>
-      <ul class="tl">
-        <li><b>Вечером</b>Налить воду, нажать Keep Warm.</li>
-        <li><b>Ночью</b>Сам держит 45&nbsp;°C — до 72&nbsp;ч.</li>
-        <li class="hot"><b>6:00</b>Вода 45&nbsp;°C — просто налить.</li>
-      </ul>
-    </div>
   </div>
 </section>
 
 <section id="pots">
-  <h2 class="reveal">Три варианта</h2>
+  <h2 class="reveal">Два варианта</h2>
   <div class="grid">
 
     <!-- 1. Fellow Stagg EKG Pro -->
@@ -325,36 +304,6 @@ footer a{color:var(--muted)}
       </div>
     </article>
 
-    <!-- 3. GROWNSY K113 -->
-    <article class="card reveal d3">
-      <div class="gallery" data-gallery>
-        <div class="slides">
-          <button type="button" aria-label="Увеличить фото 1"><img src="img/grownsy-1.jpg" alt="Стеклянный чайник-подогреватель GROWNSY K113 с дисплеем и ручкой температуры" width="849" height="1000"></button>
-          <button type="button" aria-label="Увеличить фото 2"><img src="img/grownsy-2.jpg" alt="GROWNSY: точный контроль температуры от 0 до 100 °C" loading="lazy" width="750" height="1000"></button>
-          <button type="button" aria-label="Увеличить фото 3"><img src="img/grownsy-3.jpg" alt="GROWNSY: держит заданную температуру до 72 часов" loading="lazy" width="750" height="1000"></button>
-        </div>
-        <button class="gnav prev" type="button" aria-label="Предыдущее фото">‹</button>
-        <button class="gnav next" type="button" aria-label="Следующее фото">›</button>
-        <div class="dots"></div>
-      </div>
-      <div class="card-body">
-        <div class="tags"><span class="badge green">Дешевле Fellow в 3 раза</span><span class="badge">45&nbsp;°C до 72&nbsp;ч</span></div>
-        <h3>GROWNSY K113</h3>
-        <p class="spec">1,3 л · стекло · 120 В · 600 Вт</p>
-        <ul class="f">
-          <li class="y">45&nbsp;°C — ручкой, держит до 72&nbsp;ч</li>
-          <li class="y">Есть кнопка Boil: вскипятит и сам перейдёт на 45&nbsp;°C</li>
-          <li class="y">Ни приложения, ни интернета, ни розетки с таймером</li>
-          <li class="y">4,5★ — 1&nbsp;722 оценки</li>
-          <li class="w">Без кнопки не обойтись: вечером нажать Keep Warm</li>
-        </ul>
-        <div class="price"><span class="usd num">$129,09</span><span class="brl num">(R$&nbsp;732,97)</span></div>
-        <p class="price-note">Пошлины уже в цене. Доставка в Рио R$&nbsp;8,90 ($1,57), к пятнице, 15 января.</p>
-        <div class="btns">
-          <a class="btn primary" href="https://www.amazon.com.br/dp/B088D839T5" target="_blank" rel="noopener">Amazon <small>$129,09<br>(R$&nbsp;732,97)</small></a>
-        </div>
-      </div>
-    </article>
 
   </div>
 </section>
@@ -394,19 +343,19 @@ Thank you!<button class="copy" type="button" id="copy">Скопировать п
   <p class="hint">Таблица листается вбок →</p>
   <div class="tbl-wrap reveal d1">
     <table>
-      <thead><tr><th></th><th class="best">★ Fellow Stagg EKG Pro</th><th>Tuya Wi‑Fi 1,7&nbsp;л</th><th>GROWNSY K113</th></tr></thead>
+      <thead><tr><th></th><th class="best">★ Fellow Stagg EKG Pro</th><th>Tuya Wi‑Fi 1,7&nbsp;л</th></tr></thead>
       <tbody>
-        <tr><th>Магазин</th><td class="best"><a href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq</a> <small>импортёр из США</small></td><td><a href="https://www.aliexpress.us/item/3256810332887009.html" target="_blank" rel="noopener">AliExpress</a> <small>из Китая</small></td><td><a href="https://www.amazon.com.br/dp/B088D839T5" target="_blank" rel="noopener">Amazon.com.br</a> <small>продавец grownsyofficial</small></td></tr>
-        <tr><th>Цена</th><td class="best num">$433,77 <small>(R$&nbsp;2&nbsp;462,90, Pix)</small><br><small>картой $500,89 (R$&nbsp;2&nbsp;844)</small></td><td class="warnc">Видно в карточке</td><td class="num">$129,09 <small>(R$&nbsp;732,97)</small></td></tr>
-        <tr><th>Доставка</th><td class="best yes">Бесплатно</td><td>Видно в карточке</td><td class="num">$1,57 <small>(R$&nbsp;8,90)</small></td></tr>
-        <tr><th>Срок до Рио</th><td class="best">≈&nbsp;20 дней <small>(1 день сборка + 8–19 в пути)</small></td><td>Видно в карточке</td><td class="yes">К пятнице, 15 января</td></tr>
-        <tr><th>Пошлины</th><td class="best yes">Уже в цене — при получении ничего не платить</td><td>Считаются при оформлении. До $50 — только ICMS (в Рио 20&nbsp;%). Дороже $50 — ещё 60&nbsp;% минус $30</td><td class="yes">Уже в цене</td></tr>
-        <tr><th>Гарантия, возврат</th><td class="best">Гарантия Ecletiq 3 мес.</td><td>Защита покупателя AliExpress; возврат в Китай сложный</td><td>Через Amazon</td></tr>
-        <tr class="total"><th>Итого в Рио</th><td class="best num"><b>$433,77</b></td><td class="warnc">Цена + доставка + налоги — при оформлении</td><td class="num"><b>$130,66</b> <small>(R$&nbsp;741,87)</small></td></tr>
+        <tr><th>Магазин</th><td class="best"><a href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq</a> <small>импортёр из США</small></td><td><a href="https://www.aliexpress.us/item/3256810332887009.html" target="_blank" rel="noopener">AliExpress</a> <small>из Китая</small></td></tr>
+        <tr><th>Цена</th><td class="best num">$433,77 <small>(R$&nbsp;2&nbsp;462,90, Pix)</small><br><small>картой $500,89 (R$&nbsp;2&nbsp;844)</small></td><td class="warnc">Видно в карточке</td></tr>
+        <tr><th>Доставка</th><td class="best yes">Бесплатно</td><td>Видно в карточке</td></tr>
+        <tr><th>Срок до Рио</th><td class="best">≈&nbsp;20 дней <small>(1 день сборка + 8–19 в пути)</small></td><td>Видно в карточке</td></tr>
+        <tr><th>Пошлины</th><td class="best yes">Уже в цене — при получении ничего не платить</td><td>Считаются при оформлении. До $50 — только ICMS (в Рио 20&nbsp;%). Дороже $50 — ещё 60&nbsp;% минус $30</td></tr>
+        <tr><th>Гарантия, возврат</th><td class="best">Гарантия Ecletiq 3 мес.</td><td>Защита покупателя AliExpress; возврат в Китай сложный</td></tr>
+        <tr class="total"><th>Итого в Рио</th><td class="best num"><b>$433,77</b></td><td class="warnc">Цена + доставка + налоги — при оформлении</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="tnote">Amazon посчитал доставку для центра Рио — для вашего адреса срок покажет при оформлении. Если на AliExpress при оформлении налоги не показаны — их возьмут при получении, и выйдет дороже.</p>
+  <p class="tnote">Если на AliExpress при оформлении налоги не показаны — их возьмут при получении, и выйдет дороже.</p>
 </section>
 
 <section id="compare">
@@ -414,17 +363,17 @@ Thank you!<button class="copy" type="button" id="copy">Скопировать п
   <p class="hint">Таблица листается вбок →</p>
   <div class="tbl-wrap reveal d1">
     <table>
-      <thead><tr><th></th><th class="best">★ Fellow Stagg EKG Pro</th><th>Tuya Wi‑Fi 1,7&nbsp;л</th><th>GROWNSY K113</th></tr></thead>
+      <thead><tr><th></th><th class="best">★ Fellow Stagg EKG Pro</th><th>Tuya Wi‑Fi 1,7&nbsp;л</th></tr></thead>
       <tbody>
-        <tr><th>Как работает</th><td class="best">Сам греет в 6:00 каждый день</td><td>Расписание в приложении — если оно умеет 45&nbsp;°C</td><td>Держит 45&nbsp;°C после нажатия кнопки</td></tr>
-        <tr><th>Каждый день руками</th><td class="best yes">Вечером: только вода</td><td class="warnc">Только вода — если подтвердится</td><td class="warnc">Вечером: вода + кнопка Keep Warm</td></tr>
-        <tr><th>45&nbsp;°C</th><td class="best yes">Да <small>(40–100&nbsp;°C)</small></td><td class="warnc">Не подтверждено <small>(на панели 40, 60… и «−/+»)</small></td><td class="yes">Да</td></tr>
-        <tr><th>Держит температуру</th><td class="best">60 мин на одно расписание; дольше — несколько расписаний в приложении</td><td>По разбору — 12&nbsp;ч, не подтверждено</td><td class="yes">до 72&nbsp;ч</td></tr>
-        <tr><th>Нужен интернет</th><td class="best yes">Нет</td><td class="warnc">Как правило, да — для расписания</td><td class="yes">Нет</td></tr>
-        <tr><th>Объём</th><td class="best">0,9 л</td><td>1,7 л</td><td>1,3 л</td></tr>
-        <tr><th>Мощность</th><td class="best num">1200 Вт</td><td>110&nbsp;В — неизвестно; у похожих 1400–1500&nbsp;Вт</td><td class="num">600 Вт</td></tr>
-        <tr><th>Розетка</th><td class="best warnc">10&nbsp;А с заземлением, переходник запрещён</td><td class="warnc">Скорее всего 20&nbsp;А — уточнить</td><td>10&nbsp;А, вилка через переходник</td></tr>
-        <tr><th>Оценка</th><td class="best">4,3★ · 233</td><td>Не удалось проверить</td><td>4,5★ · 1&nbsp;722</td></tr>
+        <tr><th>Как работает</th><td class="best">Сам греет в 6:00 каждый день</td><td>Расписание в приложении — если оно умеет 45&nbsp;°C</td></tr>
+        <tr><th>Каждый день руками</th><td class="best yes">Вечером: только вода</td><td class="warnc">Только вода — если подтвердится</td></tr>
+        <tr><th>45&nbsp;°C</th><td class="best yes">Да <small>(40–100&nbsp;°C)</small></td><td class="warnc">Не подтверждено <small>(на панели 40, 60… и «−/+»)</small></td></tr>
+        <tr><th>Держит температуру</th><td class="best">60 мин на одно расписание; дольше — несколько расписаний в приложении</td><td>По разбору — 12&nbsp;ч, не подтверждено</td></tr>
+        <tr><th>Нужен интернет</th><td class="best yes">Нет</td><td class="warnc">Как правило, да — для расписания</td></tr>
+        <tr><th>Объём</th><td class="best">0,9 л</td><td>1,7 л</td></tr>
+        <tr><th>Мощность</th><td class="best num">1200 Вт</td><td>110&nbsp;В — неизвестно; у похожих 1400–1500&nbsp;Вт</td></tr>
+        <tr><th>Розетка</th><td class="best warnc">10&nbsp;А с заземлением, переходник запрещён</td><td class="warnc">Скорее всего 20&nbsp;А — уточнить</td></tr>
+        <tr><th>Оценка</th><td class="best">4,3★ · 233</td><td>Не удалось проверить</td></tr>
       </tbody>
     </table>
   </div>
@@ -432,7 +381,7 @@ Thank you!<button class="copy" type="button" id="copy">Скопировать п
 
 <section id="power">
   <div class="alert reveal">
-    <p><b class="h">Розетка.</b> Fellow и GROWNSY — на 120&nbsp;В, для сети 127&nbsp;В; в 220&nbsp;В не включать. Им хватит обычной розетки на 10&nbsp;А: даже Fellow берёт 9,4&nbsp;А (1200&nbsp;Вт ÷ 127&nbsp;В).</p>
+    <p><b class="h">Розетка Fellow.</b> Он на 120&nbsp;В — для сети 127&nbsp;В; в 220&nbsp;В не включать. Хватит обычной розетки на 10&nbsp;А: он берёт 9,4&nbsp;А (1200&nbsp;Вт ÷ 127&nbsp;В).</p>
     <p><b class="h">Tuya.</b> Розетка на 10&nbsp;А выдерживает до 1270&nbsp;Вт (10&nbsp;А × 127&nbsp;В). Если версия 110&nbsp;В на 1400–1500&nbsp;Вт, как у похожих, в сети 127&nbsp;В она возьмёт больше 12&nbsp;А — нужна розетка на 20&nbsp;А. Поэтому мощность — в письме продавцу.</p>
     <p><b class="h">Вилка Fellow.</b> Инструкция запрещает переходник и требует розетку с заземлением. Электрик поставит розетку под американскую вилку с тремя контактами — лучше на линии без других мощных приборов, так тоже просит инструкция.</p>
     <p><b class="h">Fellow ночью.</b> Инструкция просит не оставлять чайник без присмотра во время нагрева. Если вечером забыть налить воду, по расписанию он просто сам выключится.</p>
@@ -441,7 +390,7 @@ Thank you!<button class="copy" type="button" id="copy">Скопировать п
 
 <footer>
   <p>Курс ЦБ Бразилии (PTAX, продажа) на 24.12.2026 — последний, 25.12 курс не публикуется: 1&nbsp;$ = R$&nbsp;5,6779 (<a href="https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-24-2026'&amp;$format=json" target="_blank" rel="noopener">данные BCB</a>). Цены, наличие и доставка проверены 25.12.2026 и могут меняться.</p>
-  <p>Источники: GROWNSY — <a href="https://www.amazon.com.br/dp/B088D839T5" target="_blank" rel="noopener">страница на Amazon.com.br</a> (цена и доставка для адреса в Рио, пошлины в цене, 120&nbsp;В, 600&nbsp;Вт, 72&nbsp;ч на фото продавца), <a href="https://manuals.plus/asin/B088D839T5" target="_blank" rel="noopener">инструкция</a> (кнопки Keep Warm и Boil) · Fellow — <a href="https://fellowproducts.com/blogs/product-tutorials/ekg-pro-menu-walkthrough" target="_blank" rel="noopener">меню: Schedule → Daily</a>, <a href="https://cdn.shopify.com/s/files/1/0057/6235/1219/files/StaggEKG_Pro_GTKYG_Mech_R4_Use.pdf" target="_blank" rel="noopener">гид Fellow</a> (расписание на нужную температуру, несколько расписаний — через приложение Fellow, Hold 15–60 мин), <a href="https://www.maxicoffee.com/images/pdf/FELLOW-Stagg-EKG-Pro-User-Manual.pdf" target="_blank" rel="noopener">инструкция по безопасности</a> (без переходника, заземление, не оставлять без присмотра), <a href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq</a> (цена, 40–100&nbsp;°C, бесплатная доставка по Бразилии, 1 + 8–19 дней, гарантия), <a href="https://www.amazon.com.br/dp/B0BF7HJ8MX" target="_blank" rel="noopener">Amazon.com.br</a> (оценка).</p>
+  <p>Источники: Fellow — <a href="https://fellowproducts.com/blogs/product-tutorials/ekg-pro-menu-walkthrough" target="_blank" rel="noopener">меню: Schedule → Daily</a>, <a href="https://cdn.shopify.com/s/files/1/0057/6235/1219/files/StaggEKG_Pro_GTKYG_Mech_R4_Use.pdf" target="_blank" rel="noopener">гид Fellow</a> (расписание на нужную температуру, несколько расписаний — через приложение Fellow, Hold 15–60 мин), <a href="https://www.maxicoffee.com/images/pdf/FELLOW-Stagg-EKG-Pro-User-Manual.pdf" target="_blank" rel="noopener">инструкция по безопасности</a> (без переходника, заземление, не оставлять без присмотра), <a href="https://ecletiq.com/chaleira-eletrica-fellow-stagg-ekg-pro-branco-fosco-com-alca-madeira-maple-controle-preciso-temperatura-09-l-110v-1200w" target="_blank" rel="noopener">Ecletiq</a> (цена, 40–100&nbsp;°C, бесплатная доставка по Бразилии, 1 + 8–19 дней, гарантия), <a href="https://www.amazon.com.br/dp/B0BF7HJ8MX" target="_blank" rel="noopener">Amazon.com.br</a> (оценка).</p>
   <p>Tuya — <a href="https://www.aliexpress.us/item/3256810332887009.html" target="_blank" rel="noopener">карточка AliExpress</a> (1,7&nbsp;л, Tuya Wi‑Fi, 40–100&nbsp;°C — по выдаче поиска; сама карточка для меня закрыта проверкой), <a href="https://www.alibaba.com/product-detail/Mutil-1-7L-Digital-Stainless-Steel_1601428259139.html" target="_blank" rel="noopener">фабричная карточка на Alibaba</a> (фото, режимы на панели), <a href="https://developer.tuya.com/en/demo/smart-kettle" target="_blank" rel="noopener">Tuya для разработчиков</a> (чайники Tuya в принципе умеют подогрев и расписание), <a href="https://community.home-assistant.io/t/kogan-smart-kettle/165466?page=5" target="_blank" rel="noopener">Home Assistant, чайник Kogan</a> (у реальной модели подогрев максимум 6&nbsp;ч — функции зависят от модели) · Пошлины — <a href="https://mistrelloassessoria.com.br/insights/compra-internacional-ate-50-dolares-imposto-zero/" target="_blank" rel="noopener">Mistrello, обновлено 14.12.2026</a> (до $50 пошлина 0 с 12.05.2026, дороже — 60&nbsp;% минус $30, налоги при оформлении), <a href="https://adoroimportar.com.br/blog/icms-importacao-por-estado/" target="_blank" rel="noopener">ICMS по штатам</a> (Рио — 20&nbsp;%).</p>
   <p>Термопоты Zojirushi убраны: ниже 70&nbsp;°C они не держат (<a href="https://store.zojirushi.com/cdn/shop/files/cdwcc_en.pdf" target="_blank" rel="noopener">инструкция CD-WCC</a>: 98/90/80/70&nbsp;°C).</p>
   <p>Фото: Amazon, Ecletiq, Alibaba. Котик: William J Sisti, Wikimedia Commons, CC BY-SA 2.0.</p>
